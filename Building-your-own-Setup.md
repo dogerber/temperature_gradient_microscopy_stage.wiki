@@ -17,7 +17,7 @@ A short description of the parts used with some notes why they were chosen
 * 3x Thermistors Amphenol ()
 * [Dual Motor Pololu Driver VNH5019] (https://www.pololu.com/product/2507)
 * 2x Peltier devices (2x 50 EUR) ( CUI Devices, [CP604060395](https://eu.mouser.com/ProductDetail/CUI-Devices/CP604060395?qs=Cb2nCFKsA8rD9rJyfrs6oA%3D%3D) )
-* Linear actuator ()
+* Linear actuator (Nanotec [LGA201S06-A-TDBA-038](https://de.nanotec.com/produkte/2607-lga201s06-a-tdba-038) ) - desired small stepsize, small size and large travel
 * Custom made stage head (see below)
 * Custom made water cooling loop (see e.g. Heating cooling circulator or commercial GPU water coolers)
 * Custom made enclosure
