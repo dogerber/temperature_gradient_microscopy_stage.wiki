@@ -5,13 +5,12 @@ The present setup is tailored to the kind of experiment I needed it for and the 
 ## Parts used
 A short description of the parts used with some notes why they were chosen
 * Arduino Mega
-* Screens:
-** TFT
-** OLED
+* [Adafruit 1.44" Color TFT LCD Display with MicroSD](https://www.adafruit.com/product/2088) (15 $)
+* [Adafruit OLED 128x64](https://www.adafruit.com/product/938)
 * 1 Power switch, 2 buttons, 1 5-way joystick
 * Cable connectors ()
-* Motor driver 8834
-* [LM4040](https://www.adafruit.com/product/2200) - For a constant and known voltage supply for the voltage divider.
+* Motor driver Plolu [DRV8834](https://www.pololu.com/product/2134)
+* [LM4040](https://www.adafruit.com/product/2200) (7.5 $)- For a constant and known voltage supply for the voltage divider.
 * Analog-to-digital converter [ADS1115](https://www.adafruit.com/product/1085)
 * 4x 1uF Capacitor, ...
 * 3x Thermistors Amphenol ()
