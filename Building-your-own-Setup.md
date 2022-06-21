@@ -21,7 +21,7 @@ A short description of the parts used with some notes why they were chosen
 * Custom made water cooling loop (see e.g. Heating cooling circulator or commercial GPU water coolers)
 * Custom made enclosure
 
-Estimated total cost of parts: 10 $.
+Approximate total cost of (non-custom) parts: $475
 
 ## Wiring diagram
 
