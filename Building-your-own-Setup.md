@@ -1,4 +1,4 @@
-
+The present setup is tailored to the kind of experiment I needed it for and the microscopy stage we have available. Any other user will probably need a different geometry, so I'll only summarise the design ideas behind rather than being specific about the design. The design files are however available at TODO.
 
 # Controller box
 
@@ -8,7 +8,20 @@ A short description of the parts used with some notes why they were chosen
 * Screens:
 ** TFT
 ** OLED
-* Buttons, switches
+* 1 Power switch, 2 buttons, 1 5-way joystick
+* Cable connectors ()
+* Motor driver 8834
+* LM4040
+* Analog-to-digital converter ADS....
+* 4x 1uF Capacitor, ...
+* 3x Thermistors Amphenol ()
+* Dual Motor Plolu Driver VNH5019
+* 2x Peltier devices ()
+* Linear actuator ()
+* Custom made stage head (see below)
+* Custom made water cooling loop (see e.g. Heating cooling circulator or commercial GPU water coolers)
+* Custom made enclosure
+
 Estimated total cost of parts: 10 $.
 
 ## Wiring diagram
@@ -18,12 +31,19 @@ Estimated total cost of parts: 10 $.
 
 ## Design reasoning
 
-## Humidity protection
+## Assembly
+Thermal paste should be applied with a Razor blade.
+Screws need to be tightened very slowly and carfully to not break the Peltier device. 
 
+After assembly the setup must be tested for stability and tightness for several hours under realistic conditions. 
+
+## Humidity protection
+When working 
 
 # Calibration
 
 ## Temperature measurement calibration
+Temperatue is determined by measuring the resistance of the Thermistors and converting this into a temperature. In order to check the measurement the resistance of resistors should be checked. Measurement noise can be reduced by either adding appropriate capacitors, averaging measurements and shielding the wires.
 
 ## PID loop tuning
 
