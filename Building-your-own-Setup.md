@@ -11,8 +11,9 @@ A short description of the parts used with some notes why they were chosen
 * 1 Power switch, 2 buttons, 1 5-way joystick
 * Cable connectors ()
 * Motor driver 8834
-* LM4040
-* Analog-to-digital converter ADS....
+* [LM4040](https://www.adafruit.com/product/2200) 
+... For a constant and known voltage supply for the voltage divider.
+* Analog-to-digital converter [ADS1115](https://www.adafruit.com/product/1085)....
 * 4x 1uF Capacitor, ...
 * 3x Thermistors Amphenol ()
 * Dual Motor Plolu Driver VNH5019
