@@ -12,7 +12,7 @@ A short description of the parts used with some notes why they were chosen
 * [LM4040](https://www.adafruit.com/product/2200) ($8)- For a constant and known voltage supply for the voltage divider.
 * Analog-to-digital converter [ADS1115](https://www.adafruit.com/product/1085) ($15)
 * 3x Thermistors Amphenol [MC65F103AN](https://www.digikey.ch/de/products/detail/MC65F103AN/235-1451-ND/6165822?itemSeq=339770248) (3x $10)
-* [Dual Motor Pololu Driver VNH5019] (https://www.pololu.com/product/2507) ($100)
+* [Dual Motor Pololu Driver VNH5019](https://www.pololu.com/product/2507) ($100)
 * 2x Peltier devices (2x $50) ( CUI Devices, [CP604060395](https://eu.mouser.com/ProductDetail/CUI-Devices/CP604060395?qs=Cb2nCFKsA8rD9rJyfrs6oA%3D%3D) )
 * Linear actuator (Nanotec [LGA201S06-A-TDBA-038](https://de.nanotec.com/produkte/2607-lga201s06-a-tdba-038) ) ($ 130) - desired small stepsize, small size and large travel
 * 1 Power switch, 2 buttons, 1 5-way joystick
