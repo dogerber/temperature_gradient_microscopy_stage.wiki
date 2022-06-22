@@ -5,6 +5,7 @@ The present setup is tailored to the kind of experiment I needed it for and the 
 ## Parts used
 A short description of the parts used with some notes why they were chosen
 * Arduino Mega ($50)
+* [Arduino Mega Proto Shield Rev3](https://store-usa.arduino.cc/products/arduino-mega-proto-shield-rev3-pcb) ($6)
 * [Adafruit 1.44" Color TFT LCD Display with MicroSD](https://www.adafruit.com/product/2088) ($15)
 * [Adafruit OLED 128x64](https://www.adafruit.com/product/938) ($20)
 * Motor driver Pololu [DRV8834](https://www.pololu.com/product/2134) ($9)
@@ -22,7 +23,7 @@ A short description of the parts used with some notes why they were chosen
 * Custom made water cooling loop (see e.g. Heating cooling circulator or commercial GPU water coolers)
 * Custom made enclosure
 
-Approximate total cost of (non-custom) parts: $475
+Approximate total cost of (non-custom) parts: $481
 
 ## Wiring diagram
 
