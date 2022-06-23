@@ -1,5 +1,7 @@
 The present setup is tailored to the kind of experiment I needed it for and the microscopy stage we have available. Any other user will probably need a different geometry, so I'll only summarise the design ideas behind rather than being specific about the design. The design files are however available at TODO.
 
+<img src="../../blob/main/images/stage_head_overview.png">
+
 # Controller box
 
 ## Parts used
@@ -62,6 +64,7 @@ Never connect the USB cable and power the Arduino through the low power line (Po
 
 
 # Stage head
+
 
 ## Design reasoning
 
