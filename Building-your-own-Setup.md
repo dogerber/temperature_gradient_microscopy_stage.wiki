@@ -27,7 +27,7 @@ Approximate total cost of (non-custom) parts: $481
 
 ## Wiring
 
-The wiring diagram can be found here: [Schematic](../../temperature_gradient_microscopy_stage/wiring_diagrams/Gelatiera_III_schematic.png), [Breadboard view](../../blob/main/wiring_diagrams/Gelatiera_III_breadboard.png), [Fritzing file](../../blob/main/wiring_diagrams/).
+The wiring diagram can be found here: [Schematic](../../blob/main/temperature_gradient_microscopy_stage/wiring_diagrams/Gelatiera_III_schematic.png), [Breadboard view](../../blob/main/wiring_diagrams/Gelatiera_III_breadboard.png), [Fritzing file](../../blob/main/wiring_diagrams/).
 
 
 <details>
