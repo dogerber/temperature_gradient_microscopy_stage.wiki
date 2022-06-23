@@ -5,7 +5,7 @@ The present setup is tailored to the kind of experiment I needed it for and the 
 ## Parts used
 A short description of the parts used with some notes why they were chosen
 * Arduino Mega ($50)
-* [Arduino Mega Proto Shield Rev3](https://store-usa.arduino.cc/products/arduino-mega-proto-shield-rev3-pcb) ($6)
+* [Arduino Mega Proto Shield Rev3](https://store-usa.arduino.cc/products/arduino-mega-proto-shield-rev3-pcb) ($6) - Makes it easy to replace the Arduino Mega if it gets burned.
 * [Adafruit 1.44" Color TFT LCD Display with MicroSD](https://www.adafruit.com/product/2088) ($15)
 * [Adafruit OLED 128x64](https://www.adafruit.com/product/938) ($20)
 * Motor driver Pololu [DRV8834](https://www.pololu.com/product/2134) ($9)
@@ -37,9 +37,13 @@ The small OLED display needs to be modified to work in SPI mode. For this, the t
 The setup needs power for the Peltiers, the linear actuator and the controller box. The Peltiers can operate the fastet with a high voltage, however the Arduino and actuator can only handle limited Voltages. Therefore I split the power into two with
 
 * High Power for Peltiers
-** test
+    * VNH5019: max. 12 A, max. 24 V
+    * Peltiers: max 6A, max. 23 V
 * Low Power for Linear actuator and Arduino
-**
+    * Arduino Mega: 7-12 V
+    * DRV8834: 1.5 A / 2.5-10.8 V
+
+Never connect the USB cable and power the Arduino through the low power line (Power Button ON), as this can damage the Arduino Mega
 
 
 # Stage head
