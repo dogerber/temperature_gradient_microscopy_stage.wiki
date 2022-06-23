@@ -32,7 +32,7 @@ The wiring diagram can be found here: [Schematic](), [Breadboard view](), [Fritz
 I set the current limiting of the DRV8834 to 0.6 A which was enough for the actuator used here. A tutorial on how to do this can be found [here](https://www.pololu.com/product/2134).
 
 The small OLED display needs to be modified to work in SPI mode. For this, the traces J1 and J2 need to be cut at the back. Note that there is a printing error on the board saying that open is for I2C mode, which is wrong. More details about this can be found [here](https://learn.adafruit.com/monochrome-oled-breakouts/wiring-128x64-oleds#converting-from-i2c-to-spi-mode-3078258-8).
-<img src="https://cdn-learn.adafruit.com/assets/assets/000/086/658/medium640/adafruit_products_newoled.jpg" width="250">
+
 
 # Stage head
 
