@@ -70,7 +70,7 @@ Never connect the USB cable and power the Arduino through the low power line (Po
 
 # Stage head
 
-CAD files are available on the public [Onshape Document](https://cad.onshape.com/documents/2c2d6864af63ef92d1c331be/w/ec44d2a778239f50e6878a04/e/80f663fcc3845f017a52d244?renderMode=0&uiState=62b462bfd0c183270ef6892f). .step files can be downloaded from there.
+CAD files are available on the public [Onshape Document](https://cad.onshape.com/documents/2c2d6864af63ef92d1c331be/w/ec44d2a778239f50e6878a04/e/80f663fcc3845f017a52d244?renderMode=0&uiState=62b462bfd0c183270ef6892f). .step files can be downloaded from there. Technical drawing can be downloaded [here](../../blob/main/stage_head_technical_drawing.pdf).
 
 <a href="https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/273991163a0219cb47ae600195e690335536d520/images/stage_head_overview.png">
 <img src="https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/273991163a0219cb47ae600195e690335536d520/images/stage_head_overview.png" width = 50% align="right">
