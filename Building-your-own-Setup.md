@@ -86,22 +86,11 @@ CAD files are available on the public [Onshape Document](https://cad.onshape.com
 * **Cooling backplate**: This design depends on the microscope stage opening. The current design was made for a 160x110 mm opening "Universal insert" [I-3091](https://www.asiimaging.com/products/stages-inserts/160-x-110-mm-slide-inserts/). A copperplate can be added between Peltier device and cooling circuit to ensure tightness (even if the peltier device shoud crack).
 
 
-## Assembly Notes
-Thermal paste should be applied with a Razor blade.
-Screws need to be tightened very slowly and carfully to not break the Peltier device. 
+**Assembly Notes:**
+* Thermal paste should be applied with a Razor blade.
+* Screws need to be tightened very slowly and carfully to not break the Peltier device. 
+* After assembly the setup must be tested for stability and tightness for several hours under realistic conditions. 
 
-After assembly the setup must be tested for stability and tightness for several hours under realistic conditions. 
-
-## Humidity protection
-When working 
-
-# Code explanation
-
-## Libraries used
-* [GEM ](https://github.com/Spirik/GEM) - for the menu system
-* SdFat - for SD Card writing / reading
-* Adafruit_ADS1X15, Adafruit_GFX, Adafruit_SSD1351, Adafruit_SSD1306, Adafruit_SPIFlash, Adafruit_ImageReader, 
-* Pololu DRV8834
 
 
 # Calibration
