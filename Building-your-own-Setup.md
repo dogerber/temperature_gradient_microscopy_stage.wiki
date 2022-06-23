@@ -1,20 +1,5 @@
 The present setup is tailored to the kind of experiment I needed it for and the microscopy stage we have available. Any other user will probably need a different geometry, so I'll only summarise the design ideas behind rather than being specific about the design. The design files are however available at TODO.
 
-<a href="https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/273991163a0219cb47ae600195e690335536d520/images/stage_head_overview.png">
-<img src="https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/273991163a0219cb47ae600195e690335536d520/images/stage_head_overview.png" width = 50% align="right">
-</a>
-
-* **Humidity protection**: This is crucial to limit condensation on the copper blocks when operating at temperatures below room temperature. Condensation can decrease image quality or prevent sample movement. The humidity protection here is optimized for a copper block spacing of 2.2 mm, at which it fits tightly. Any opening should be further closed with sticky tape or foam. Especially at the opening towards the translation frame it makes sense to have some kind of lip to close the slit down while still allowing the translation frame to be moved.
-* **Copper block (top)**: This makes sure the sample is surrounded by the same temperature on both sides to make the temperature gradient as 1D as possible. This should be made from copper in to have good thermal conductivity from the lower base to the top, as it can only be thermally connected far from the window of observation in between the copper blocks.
-* **Sample**: The current design is optimized for standard microscopy glass slides 50x24 mm and maximum height of 1 mm (depending on the spacer)
-* **Translation frame**: Should fit tightly with the sample geometry.
-* **Linear actuator**: Moves the sample relative to the applied temperature gradient. The coupling to the frame is made with a weak clamp, so if there's any resistance (i.e. when the frame freezes to the copper block) the motor can slide past the frame and will not be damaged. The maximum travel range of the motor should be marked on the cooling backplate as well as the middle in order to calibrate the movement and preventing a movement out of range (which can damage the actuator)
-* **Spacer**: Thermal connection between the top and bottom copper part. Shoudl be as small as the sample geometry allows. This can easily be exchanged
-* **Copper block (bottom)**: This has space for two samples next to each other (one position below the top copper blocks and one next to it). This allows for ice nucleation on the uncovered position (usually done with a "cold finger", e.g. liquid nitrogen cooled cotton swab), after which the sample can be pushed to the covered position. The thermistors are located in the covered position as close as possible to the typical observation window. The copper blocks should be as thin as they can be machined (while still allowing for a channel inside them to hold the thermistors), as this limits how close the microscope objective can approach the sample. _Only microscope objectives with a working distance larger than the thickness (+ the distance one wants to move into the sample + sample wall thickness) of the lower copper block can be used._ Low thermal conductiviy screws must be used to connect the copper block to the cooling backplate (to not cause a thermal short).
-* **Peltier device**: Optimized for large possibly temperature difference (as in steady opertion little heat flow is expected) and geometry as close as possible to the copper block (bottom).
-* **Cooling connection**: The cooling must be sufficient to keep the backplate at a constant temperature and this must be tested extensively at realistic conditions. 
-* **Cooling backplate**: This design depends on the microscope stage opening. The current design was made for a 160x110 mm opening "Universal insert" [I-3091](https://www.asiimaging.com/products/stages-inserts/160-x-110-mm-slide-inserts/). A copperplate can be added between Peltier device and cooling circuit to ensure tightness (even if the peltier device shoud crack).
-
  
 
 
@@ -86,7 +71,23 @@ Never connect the USB cable and power the Arduino through the low power line (Po
 
 ## Design reasoning
 
-## Assembly
+<a href="https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/273991163a0219cb47ae600195e690335536d520/images/stage_head_overview.png">
+<img src="https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/273991163a0219cb47ae600195e690335536d520/images/stage_head_overview.png" width = 50% align="right">
+</a>
+
+* **Humidity protection**: This is crucial to limit condensation on the copper blocks when operating at temperatures below room temperature. Condensation can decrease image quality or prevent sample movement. The humidity protection here is optimized for a copper block spacing of 2.2 mm, at which it fits tightly. Any opening should be further closed with sticky tape or foam. Especially at the opening towards the translation frame it makes sense to have some kind of lip to close the slit down while still allowing the translation frame to be moved.
+* **Copper block (top)**: This makes sure the sample is surrounded by the same temperature on both sides to make the temperature gradient as 1D as possible. This should be made from copper in to have good thermal conductivity from the lower base to the top, as it can only be thermally connected far from the window of observation in between the copper blocks.
+* **Sample**: The current design is optimized for standard microscopy glass slides 50x24 mm and maximum height of 1 mm (depending on the spacer)
+* **Translation frame**: Should fit tightly with the sample geometry.
+* **Linear actuator**: Moves the sample relative to the applied temperature gradient. The coupling to the frame is made with a weak clamp, so if there's any resistance (i.e. when the frame freezes to the copper block) the motor can slide past the frame and will not be damaged. The maximum travel range of the motor should be marked on the cooling backplate as well as the middle in order to calibrate the movement and preventing a movement out of range (which can damage the actuator)
+* **Spacer**: Thermal connection between the top and bottom copper part. Shoudl be as small as the sample geometry allows. This can easily be exchanged
+* **Copper block (bottom)**: This has space for two samples next to each other (one position below the top copper blocks and one next to it). This allows for ice nucleation on the uncovered position (usually done with a "cold finger", e.g. liquid nitrogen cooled cotton swab), after which the sample can be pushed to the covered position. The thermistors are located in the covered position as close as possible to the typical observation window. The copper blocks should be as thin as they can be machined (while still allowing for a channel inside them to hold the thermistors), as this limits how close the microscope objective can approach the sample. _Only microscope objectives with a working distance larger than the thickness (+ the distance one wants to move into the sample + sample wall thickness) of the lower copper block can be used._ Low thermal conductiviy screws must be used to connect the copper block to the cooling backplate (to not cause a thermal short).
+* **Peltier device**: Optimized for large possibly temperature difference (as in steady opertion little heat flow is expected) and geometry as close as possible to the copper block (bottom).
+* **Cooling connection**: The cooling must be sufficient to keep the backplate at a constant temperature and this must be tested extensively at realistic conditions. 
+* **Cooling backplate**: This design depends on the microscope stage opening. The current design was made for a 160x110 mm opening "Universal insert" [I-3091](https://www.asiimaging.com/products/stages-inserts/160-x-110-mm-slide-inserts/). A copperplate can be added between Peltier device and cooling circuit to ensure tightness (even if the peltier device shoud crack).
+
+
+## Assembly Notes
 Thermal paste should be applied with a Razor blade.
 Screws need to be tightened very slowly and carfully to not break the Peltier device. 
 
