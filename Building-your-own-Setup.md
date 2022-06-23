@@ -2,9 +2,6 @@ The present setup is tailored to the kind of experiment I needed it for and the 
 
  
 
-
-
-
 # Controller box
 
 ## Parts used
