@@ -25,6 +25,8 @@ A short description of the parts used with some notes why they were chosen
 * 4x 1uF Capacitor, 1x 100 uF Capacitor
 * Piezo Buzzer
 * Custom made stage head (see below)
+* EPDM O-rings
+* Plastic screws 
 * Custom made water cooling loop (see e.g. Heating cooling circulator or commercial GPU water coolers)
 * Custom made enclosure
 
