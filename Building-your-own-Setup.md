@@ -32,6 +32,7 @@ The wiring diagram can be found here: [Schematic](), [Breadboard view](), [Fritz
 <details>
   <summary>Schematic</summary>
 [[/wiring_diagrams/Gelatiera_III_schematic.png|test]]
+<img src="wiring_diagrams/Gelatiera_III_schematic.png">
 </details>
 
 I set the current limiting of the DRV8834 to 0.6 A which was enough for the actuator used here. A tutorial on how to do this can be found [here](https://www.pololu.com/product/2134).
