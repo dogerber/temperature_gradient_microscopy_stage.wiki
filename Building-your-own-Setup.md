@@ -27,12 +27,12 @@ Approximate total cost of (non-custom) parts: $481
 
 ## Wiring
 
-The wiring diagram can be found here: [Schematic](), [Breadboard view](), [Fritzing file]().
+The wiring diagram can be found here: [Schematic](/wiring_diagrams/Gelatiera_III_schematic.png), [Breadboard view](), [Fritzing file]().
+
 
 <details>
   <summary>Schematic</summary>
-[[/wiring_diagrams/Gelatiera_III_schematic.png|test]]
-<img src="wiring_diagrams/Gelatiera_III_schematic.png">
+<img src="https://github.com/gerberli/temperature_gradient_microscopy_stage/blob/main/wiring_diagrams/Gelatiera_III_schematic.png?raw=true)">
 </details>
 
 I set the current limiting of the DRV8834 to 0.6 A which was enough for the actuator used here. A tutorial on how to do this can be found [here](https://www.pololu.com/product/2134).
