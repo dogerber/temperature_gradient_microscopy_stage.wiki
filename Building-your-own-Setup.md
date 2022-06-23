@@ -50,6 +50,47 @@ The wiring diagram can be found here: [Schematic](../../temperature_gradient_mic
 </a>
 </details>
 
+<details>
+  <summary>PIN connections as list</summary>
+<ul style="list-style: none;">
+<li>4 VNH5019 - M1A</li>
+<li>   5 VNH5019 - M1B</li>
+<li>   6 VNH5019 - M1ENABLE</li>
+<li>   7 VNH5019 - M1PWM</li>
+<li>   8 VNH5019 - M2A</li>
+<li>   9 VNH5019 - M2B</li>
+<li>   10 VNH5019 - M2ENABLE</li>
+<li>   11 VNH5019 - M2PWM</li>
+<li>   12 BUZZER-PIN</li>
+
+<li>   22 DRV8834 - DIR</li>
+<li>   23 DRV8834 - STEP</li>
+<li>   24 DRV8834 - M0</li>
+<li>   25 DRV8834 - M1</li>
+<li>   26 DRV8834 - Sleep</li>
+ 
+<li>   30 Button - OK</li>
+<li>   31 Button - cancel</li>
+<li>   32 Joystick - Left</li>
+<li>   35 Joystick - Push ? (not used)</li>
+<li>   34 Joystick - Up</li>
+<li>   35 Joystick - Down</li>
+<li>   37 Joystick - Right</li>
+ 
+<li>   38 TFT_DC</li>
+<li>   40 SD_CS CCS on display</li>
+<li>   41 TFT_CS                                           </li>
+<li>   42 OLED_DC</li>
+<li>   43 OLED_CS  </li>
+ 
+<li>   50 MISO</li>
+<li>   51 MOSI</li>
+<li>   52 SCK, Clock</li>
+ 
+<li>   SCL, SDA (I2C): for ADS1115 (temperature measurement)</li>
+</ul>
+</details>
+
 I set the current limiting of the DRV8834 to 0.6 A which was enough for the actuator used here. A tutorial on how to do this can be found [here](https://www.pololu.com/product/2134).
 
 The small OLED display needs to be modified to work in SPI mode. For this, the traces J1 and J2 need to be cut at the back. Note that there is a printing error on the board saying that open is for I2C mode, which is wrong. More details about this can be found [here](https://learn.adafruit.com/monochrome-oled-breakouts/wiring-128x64-oleds#converting-from-i2c-to-spi-mode-3078258-8).
