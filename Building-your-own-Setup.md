@@ -95,7 +95,8 @@ CAD files are available on the public [Onshape Document](https://cad.onshape.com
 # Calibration
 
 ## Temperature measurement calibration
-Temperatue is determined by measuring the resistance of the Thermistors and converting this into a temperature. In order to check the measurement the resistance of resistors should be checked. Measurement noise can be reduced by either adding appropriate capacitors, averaging measurements and shielding the wires.
+Temperatue is determined by measuring the resistance of the thermistors and converting this into a temperature. In order to check the measurement the resistance of resistors should be checked. Measurement noise can be reduced by either adding appropriate capacitors, averaging measurements and shielding the wires.
+If the correct resistance is measured, the temperature measured should also be checked. Best practise is to use an [ice bath](https://www.thermoworks.com/thermapen101-creating-an-icebath/) or a calibrated reference thermometer. 
 
 ## PID loop tuning
 The PID loop can be checked by connecting a USB cable, running the Arduino Serial Plotter (ctrl+L) and enabling the option Settings/Output T on the controller (make sure any other Serial communication is disabled). The plotter will then show the set and actual temperature values.
