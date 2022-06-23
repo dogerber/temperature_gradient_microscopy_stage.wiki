@@ -29,9 +29,4 @@ Humidity can be a large problem for the experiment, either because it makes imag
 It is good practice to put a glass slide with dessiccator beads on it onto the copper block during the experiment. Furthermore any condensation should be removed before the Setup is closed. 
 After the experiment it should be studied where frost / condensation appeared in the setup and the enclosure should be optimised accordingly for the next experiment
 
-## Experiment
 
-Place your sample on the copper block and let it equilibrate.
-
-
-### Explanation of the Display and Menu
