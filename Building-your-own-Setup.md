@@ -4,15 +4,9 @@ The present setup is tailored to the kind of experiment I needed it for and the 
 <img src="https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/273991163a0219cb47ae600195e690335536d520/images/stage_head_overview.png" width = 50% align="right">
 </a>
 
-* Humidity protection: This is crucial to limit condensation on the copper blocks when operating at temperatures below room temperature.
-* Humidity protection: This is crucial to limit condensation on the copper blocks when operating at temperatures below room temperature.
-* Humidity protection: This is crucial to limit condensation on the copper blocks when operating at temperatures below room temperature.
-* Humidity protection: This is crucial to limit condensation on the copper blocks when operating at temperatures below room temperature.
-* Humidity protection: This is crucial to limit condensation on the copper blocks when operating at temperatures below room temperature.
-* Humidity protection: This is crucial to limit condensation on the copper blocks when operating at temperatures below room temperature.
-* Humidity protection: This is crucial to limit condensation on the copper blocks when operating at temperatures below room temperature.
-* Humidity protection: This is crucial to limit condensation on the copper blocks when operating at temperatures below room temperature.
-* Humidity protection: This is crucial to limit condensation on the copper blocks when operating at temperatures below room temperature.
+* **Humidity protection**: This is crucial to limit condensation on the copper blocks when operating at temperatures below room temperature. Condensation can decrease image quality or prevent sample movement. The humidity protection here is optimized for a copper block spacing of 2.2 mm, at which it fits tightly. Any opening should be further closed with sticky tape or foam. Especially at the opening towards the translation frame it makes sense to have some kind of lip to close the slit down while still allowing the translation frame to be moved.
+* **Copper block (top)**: This makes sure the sample is surrounded by the same temperature on both sides to make the temperature gradient as 1D as possible. This should be made from copper in to have good thermal conductivity from the lower base to the top, as it can only be thermally connected far from the window of observation in between the copper blocks.
+ 
 
 
 
