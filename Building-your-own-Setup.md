@@ -1,6 +1,6 @@
 The present setup is tailored to the kind of experiment I needed it for and the microscopy stage we have available. Any other user will probably need a different geometry, so I'll only summarise the design ideas behind rather than being specific about the design. The design files are however available at TODO.
 
-<img src="[../../temperature_gradient_microscopy_stage/blob/main/images/stage_head_overview.png](https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/273991163a0219cb47ae600195e690335536d520/images/stage_head_overview.png)">
+[<img src="[../../temperature_gradient_microscopy_stage/blob/main/images/stage_head_overview.png](https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/273991163a0219cb47ae600195e690335536d520/images/stage_head_overview.png)">](https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/273991163a0219cb47ae600195e690335536d520/images/stage_head_overview.png)
 
 
 # Controller box
