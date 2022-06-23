@@ -98,5 +98,17 @@ CAD files are available on the public [Onshape Document](https://cad.onshape.com
 Temperatue is determined by measuring the resistance of the Thermistors and converting this into a temperature. In order to check the measurement the resistance of resistors should be checked. Measurement noise can be reduced by either adding appropriate capacitors, averaging measurements and shielding the wires.
 
 ## PID loop tuning
+The PID loop can be checked by connecting a USB cable, running the Arduino Serial Plotter (ctrl+L) and enabling the option Settings/Output T on the controller (make sure any other Serial communication is disabled). The plotter will then show the set and actual temperature values.
+The PID variables can be changed in Settings/Pgain, Igain and Dgain (they will reset to the hard coded values when the controller is restarted).
+There are [many ways](https://en.wikipedia.org/wiki/PID_controller#Loop_tuning) to tune a PID loop, this is the way I did it:
+* turn Igain and Dgain to 0
+* Turn Pgain up until the temperature oscillates continuously around the target value
+* Turn Pgain down until this is not the case anymore
+* Turn Igain up until the signal reaches the target within reasonable time
+* Turn Dgain up to reduce any oscillation.
+
+The performance is always a tradeoff between speed, precision and acceptable overshoot. It is worth noting, that the peltier heats much faster than it cools. I personally optimized for cooling performance and little overshoot. 
+
 
 ## Motor movement calibration
+The motor stepsize should be measured on a microscope and updated in the code for the Arduino. The variable "mot_maxPos" must then be adjusted to prevent movement out of the range of the linear actuator.
