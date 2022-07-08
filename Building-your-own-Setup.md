@@ -28,6 +28,8 @@ A short description of the parts used with some notes why they were chosen
 * Plastic screws 
 * Custom made water cooling loop (see e.g. Heating cooling circulator or commercial GPU water coolers)
 * Custom made enclosure
+* Connector for signal cable [Binder Mini Connector Plug 14 Contacts](https://www.distrelec.ch/en/mini-connector-plug-14-contacts-3a-60v-ip40-binder-09-0341-02-14/p/14402780?track=true&no-cache=true&marketingPopup=false)
+* Connector for power cables: [Mega-Fit Molex 4-pin](https://www.distrelec.ch/en/cable-assembly-mega-fit-receptacle-mega-fit-receptacle-circuits-600mm-molex-216400-1043/p/30196028) and [Mega-Fit Molex 2-pin](https://www.distrelec.ch/en/cable-assembly-mega-fit-receptacle-mega-fit-receptacle-circuits-600mm-molex-216400-1023/p/30196022?track=true&no-cache=true&marketingPopup=false).
 
 Approximate total cost of (non-custom) parts: $481
 
@@ -131,7 +133,8 @@ An important parameter is the overall weight of the stage, as it must be below t
 
 
 **Assembly Notes:**
-* Thermal paste should be applied with a Razor blade.
+* Thermal paste should be applied with a Razor blade. It is very important that the thermal paste layer thickness is similar on both sides in order for the copper blocks to perfectly align. If they are not aligned properly the sample can not be moved across the blocks. 
+* It is recommended to use some alignment tool (e.g. 3D-printed T-piece) to make the copper blocks parallel towards the opening between them.
 * Screws need to be tightened very slowly and carfully to not break the Peltier device. 
 * After assembly the setup must be tested for stability and tightness for several hours under realistic conditions. 
 
