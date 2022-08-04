@@ -29,4 +29,19 @@ Humidity can be a large problem for the experiment, either because it makes imag
 It is good practice to put a glass slide with dessiccator beads on it onto the copper block during the experiment. Furthermore any condensation should be removed before the Setup is closed. 
 After the experiment it should be studied where frost / condensation appeared in the setup and the enclosure should be optimised accordingly for the next experiment
 
+## Summary
+1. Remove neighboring objectives from Objetive turret; add Obejctive range extender (2x 15mm)
+2. Test wet-power-shutoff Sensors by touching that they turn the power off (will beep when succesfull)
+3. Mount spil-protection with Water sensors
+4. Add 3D printed frame with plastic against humidity
+5. Connect all cables of Gelatiera 3 to power, check all wires and tubes for damage
+6. Run at a comparable temperature Profile to the target profile for at least 10 minutes **off the microscope**. Check for water leakage and cooling performance.
+7. Choose and mount correct translational frame for your sample. The tighter the better
+8. Heat stage head up to Room temperature or 35 °C to remove any condensation that appeared during the test run. Wait 10 minutes
+9. Cool to room temperature, mount sample and if necessary Silica beads (trap humidity) next to sample on copper blocks and next to objective 
+10. Mount Gelatiera hat (top humidity protection)
+11. Mount Stage head on carefully on microscope. Do not push on the piezo stage with this weight. Make sure the stage head is fixed and does not wobble in the frame
+12. Apply the intended temperature profile. Slow cooling rates can help against condensation
+
+
 
