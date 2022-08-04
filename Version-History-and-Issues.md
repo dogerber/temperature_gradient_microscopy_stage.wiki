@@ -1,7 +1,8 @@
 # Version history
 * v1.0.0 - initial commit
 
-
+# Planned features
+* Temperature cycling mode
 
 # Issues
 ## Code
