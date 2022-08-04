@@ -44,5 +44,12 @@ After the experiment it should be studied where frost / condensation appeared in
 12. Apply the intended temperature profile. Slow cooling rates can help against condensation
 13. Move the motor to the middle position (either digitaly or by turning Settings/Motor hold off and turning the barrel on the motor by hand) and reset the 0 position of the motor.
 
+After the experiment
+1. Remove stage head from microscope
+2. Remove Gelatiera hat, observe where ice/condensation formed to improve performance for the next experiment
+3. Remove sample 
+4. Dry stage head by heating to 35 °C 
+5. Disconnect power and store all cables/parts at their designated place
+
 
 
