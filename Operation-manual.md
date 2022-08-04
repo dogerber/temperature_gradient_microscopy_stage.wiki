@@ -16,7 +16,7 @@ Check before every usage:
 * Thermistor placement
 * Tightness of all tube conenctions and Peltier - Backplate connection
 
-Do never power the Arduino through the USB connection when the power switch is turned ON, as this can damage the Arduino and driver boards.
+**Do never power the Arduino through the USB connection when the power switch is turned ON, as this can damage the Arduino and driver boards.**
 
 
 ### Motor calibration
@@ -29,7 +29,7 @@ Humidity can be a large problem for the experiment, either because it makes imag
 It is good practice to put a glass slide with dessiccator beads on it onto the copper block during the experiment. Furthermore any condensation should be removed before the Setup is closed. 
 After the experiment it should be studied where frost / condensation appeared in the setup and the enclosure should be optimised accordingly for the next experiment
 
-## Summary
+### Standard operation protocol (SOP)
 1. Remove neighboring objectives from Objetive turret; add Obejctive range extender (2x 15mm)
 2. Test wet-power-shutoff Sensors by touching that they turn the power off (will beep when succesfull)
 3. Mount spil-protection with Water sensors
@@ -42,6 +42,7 @@ After the experiment it should be studied where frost / condensation appeared in
 10. Mount Gelatiera hat (top humidity protection)
 11. Mount Stage head on carefully on microscope. Do not push on the piezo stage with this weight. Make sure the stage head is fixed and does not wobble in the frame
 12. Apply the intended temperature profile. Slow cooling rates can help against condensation
+13. Move the motor to the middle position (either digitaly or by turning Settings/Motor hold off and turning the barrel on the motor by hand) and reset the 0 position of the motor.
 
 
 
