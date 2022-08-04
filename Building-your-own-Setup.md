@@ -146,6 +146,8 @@ An important parameter is the overall weight of the stage, as it must be below t
 Temperatue is determined by measuring the resistance of the thermistors and converting this into a temperature. In order to check the measurement the resistance of resistors should be checked. Measurement noise can be reduced by either adding appropriate capacitors, averaging measurements and shielding the wires.
 If the correct resistance is measured, the temperature measured should also be checked. Best practise is to use an [ice bath](https://www.thermoworks.com/thermapen101-creating-an-icebath/) or a calibrated reference thermometer. 
 
+The temperature in the copper blocks is not necessarily the temperature in your sample cell. To measure the temperature in the sample cell a small thermistor can be connected to the third temperature channel (T3) and placed in the sample cell during operation. It is important to note, that for small spacings between the copper blocks, the two temperatures can influence each other.
+
 ## PID loop tuning
 The PID loop can be checked by connecting a USB cable, running the Arduino Serial Plotter (ctrl+L) and enabling the option Settings/Output T on the controller (make sure any other Serial communication is disabled). The plotter will then show the set and actual temperature values.
 The PID variables can be changed in Settings/Pgain, Igain and Dgain (they will reset to the hard coded values when the controller is restarted).
