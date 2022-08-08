@@ -1,4 +1,5 @@
 # Version history
+* v1.0.1 - Fixed a bug where movement speed in the negative direction was too fast.
 * v1.0.0 - initial commit
 
 # Planned features
