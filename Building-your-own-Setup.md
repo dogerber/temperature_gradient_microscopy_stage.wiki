@@ -45,12 +45,6 @@ The wiring diagram can be found here: [Schematic](../../temperature_gradient_mic
 </a>
 </details>
 
-<details>
-  <summary>Breadboard drawing</summary>
-<a href="https://github.com/gerberli/temperature_gradient_microscopy_stage/blob/main/wiring_diagrams/Gelatiera_III_breadboard.png">
-<img src="https://github.com/gerberli/temperature_gradient_microscopy_stage/blob/main/wiring_diagrams/Gelatiera_III_breadboard.png?raw=true)" width=80%>
-</a>
-</details>
 
 <details>
   <summary>PIN connections as list</summary>
