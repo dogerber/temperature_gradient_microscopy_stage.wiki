@@ -89,8 +89,8 @@ The wiring diagram can be found here: [Schematic](../../temperature_gradient_mic
 
 <details>
   <summary>Signal cable pinout</summary>
-<a href="https://github.com/gerberli/temperature_gradient_microscopy_stage/blob/main/wiring_diagrams/signal_cable_layout.png">
-<img src="https://github.com/gerberli/temperature_gradient_microscopy_stage/blob/main/wiring_diagrams/signal_cable_layout.png?raw=true)" width=80%>
+<a href="https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/main/images/signal_cable_layout.png">
+<img src="https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/main/images/signal_cable_layout.png?raw=true)" width=80%>
 </a>
 </details>
 
