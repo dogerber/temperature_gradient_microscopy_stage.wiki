@@ -52,4 +52,8 @@ After the experiment
 5. Disconnect power and store all cables/parts at their designated place
 
 
+# Troubleshooting
 
+## Sensors not working
+- Tap all cable connection points to find loose contacts.
+- put 10 or 30 kOhm resistor into various places where the sensor is connected (Control box, signal cable, stage head) to localized the broken connection.
