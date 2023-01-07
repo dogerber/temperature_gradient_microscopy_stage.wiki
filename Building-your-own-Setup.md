@@ -28,7 +28,7 @@ A short description of the parts used with some notes why they were chosen
 * [Plastic screws](https://de.misumi-ec.com/vona2/detail/110301997040/?HissuCode=PACK-RENS3-10#) (low thermal conductivity)
 * Custom made water cooling loop (see e.g. Heating cooling circulator or commercial GPU water coolers)
 * Custom made enclosure
-* Connector for signal cable [Binder Mini Connector Plug 14 Contacts](https://www.distrelec.ch/en/mini-connector-plug-14-contacts-3a-60v-ip40-binder-09-0341-02-14/p/14402780?track=true&no-cache=true&marketingPopup=false)
+* Connector for signal cable [Binder Mini Connector Plug 14 Contacts](https://www.distrelec.ch/en/mini-connector-plug-14-contacts-3a-60v-ip40-binder-09-0341-02-14/p/14402780?track=true&no-cache=true&marketingPopup=false), it would be better to use D-Sub cables
 * Connector for power cables: [Mega-Fit Molex 4-pin](https://www.distrelec.ch/en/cable-assembly-mega-fit-receptacle-mega-fit-receptacle-circuits-600mm-molex-216400-1043/p/30196028) and [Mega-Fit Molex 2-pin](https://www.distrelec.ch/en/cable-assembly-mega-fit-receptacle-mega-fit-receptacle-circuits-600mm-molex-216400-1023/p/30196022?track=true&no-cache=true&marketingPopup=false).
 
 Approximate total cost of (non-custom) parts: $481
