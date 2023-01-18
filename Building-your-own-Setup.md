@@ -68,9 +68,9 @@ The wiring diagram can be found here: [Schematic](../../temperature_gradient_mic
 <li>   30 Button - OK</li>
 <li>   31 Button - cancel</li>
 <li>   32 Joystick - Left</li>
-<li>   35 Joystick - Push ? (not used)</li>
 <li>   34 Joystick - Up</li>
 <li>   35 Joystick - Down</li>
+<li>   36 Joystick - Push ? (not used)</li>
 <li>   37 Joystick - Right</li>
  
 <li>   38 TFT_DC</li>
