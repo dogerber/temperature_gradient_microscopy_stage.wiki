@@ -8,7 +8,7 @@ The present setup is tailored to the kind of experiment I needed it for and the 
 A short description of the parts used with some notes why they were chosen
 * Arduino Mega ($50)
 * [Arduino Mega Proto Shield Rev3](https://store-usa.arduino.cc/products/arduino-mega-proto-shield-rev3-pcb) ($6) - Makes it easy to replace the Arduino Mega if it gets burned.
-* [OLED Breakout Board - 16-bit Color 1.5" w/microSD](https://www.adafruit.com/product/1431) ($15)
+* [OLED Breakout Board - 16-bit Color 1.5" w/microSD](https://www.adafruit.com/product/1431) ($50)
 * [Adafruit OLED 128x64](https://www.adafruit.com/product/938) ($20)
 * Motor driver Pololu [DRV8834](https://www.pololu.com/product/2134) ($9)
 * [LM4040](https://www.adafruit.com/product/2200) ($8)- For a constant and known voltage supply for the voltage divider.
