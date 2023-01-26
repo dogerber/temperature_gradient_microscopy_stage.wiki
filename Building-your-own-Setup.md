@@ -20,6 +20,7 @@ A short description of the parts used with some notes why they were chosen
 * 2x Peltier devices (2x $50) ( CUI Devices, [CP604060395](https://eu.mouser.com/ProductDetail/CUI-Devices/CP604060395?qs=Cb2nCFKsA8rD9rJyfrs6oA%3D%3D) )
 * Linear actuator (Nanotec [LGA201S06-A-TDBA-038](https://de.nanotec.com/produkte/2607-lga201s06-a-tdba-038) ) ($ 130) - desired small stepsize, small size and large travel
 * 1 Power switch, 2 buttons, 1 5-way joystick
+* One low and one high power supply, depending on motor and Peltier device choice, see below
 * Cable connectors, wires
 * 4x 1uF Capacitor, 1x 100 uF Capacitor
 * Piezo Buzzer
@@ -32,6 +33,9 @@ A short description of the parts used with some notes why they were chosen
 * Connector for power cables: [Mega-Fit Molex 4-pin](https://www.distrelec.ch/en/cable-assembly-mega-fit-receptacle-mega-fit-receptacle-circuits-600mm-molex-216400-1043/p/30196028) and [Mega-Fit Molex 2-pin](https://www.distrelec.ch/en/cable-assembly-mega-fit-receptacle-mega-fit-receptacle-circuits-600mm-molex-216400-1023/p/30196022?track=true&no-cache=true&marketingPopup=false).
 
 Approximate total cost of (non-custom) parts: $481
+
+**If you use any other parts** then specified above, make sure that no maximum Voltage / Ampere restricitons are violated. Check especially the power requirements / allowances for all power sockets, peltier devices and motors, as well as the allowance stated above if using these parts. Futhermore it is important to use the correct wire thickness when working with high Ampere currents. For a guide on this see [here](https://www.thespruce.com/matching-wire-size-to-circuit-amperage-1152865). 
+If any of these precautions are neglected it is likely that the device will set itself on fire!
 
 ## Wiring
 
@@ -101,21 +105,20 @@ The small OLED display needs to be modified to work in SPI mode. For this, the t
 ### Power considerations
 The setup needs power for the Peltiers, the linear actuator and the controller box. The Peltiers can operate the fastet with a high voltage, however the Arduino and actuator can only handle limited Voltages. Therefore I split the power into two with
 
-* High Power Supply for Peltiers
+* High Power Supply for Peltiers (19 V, 16 A)
     * VNH5019: max. 12 A, max. 24 V
     * Peltiers: max 6A, max. 23 V
-* Low Power Supply for Linear actuator and Arduino
+* Low Power Supply for Linear actuator and Arduino (9V, 5 A)
     * Arduino Mega: 7-12 V
     * DRV8834: 1.5 A / 2.5-10.8 V
 
-Never connect the USB cable and power the Arduino through the low power line (Power Button ON), as this can damage the Arduino Mega
+Never connect the USB cable and power the Arduino through the low power line (Power Button ON), as this can damage the Arduino Mega.
 
 
 # Assembly Notes
 Make sure that the Peltier devices are connected with the right polarity, change the cable polarity when it cools instead of heats. Also ensure that the two peltier devices are in contact with the correct temperature sensor.
 
-If you use any other parts then specified above, make sure that no maximum Voltage / Ampere restricitons are violated. Check especially the power requirements / allowances for all power sockets, peltier devices and motors, as well as the allowance stated above if using these parts. Futhermore it is important to use the correct wire thickness when working with high Ampere currents. For a guide on this see [here](https://www.thespruce.com/matching-wire-size-to-circuit-amperage-1152865). 
-If any of these precautions are neglected it is likely that the device will set itself on fire!
+
 
 
 # Stage head
