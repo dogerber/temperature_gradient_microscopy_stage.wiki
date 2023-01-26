@@ -93,6 +93,11 @@ The wiring diagram can be found here: [Schematic](../../temperature_gradient_mic
 
 <details>
   <summary>Signal cable pinout</summary>
+<a href="https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/main/images/dsub-15_pinout.png">
+<img src="https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/main/images/dsub-15_pinout.png?raw=true)" width=80%>
+</a>
+
+Old:
 <a href="https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/main/images/signal_cable_layout.png">
 <img src="https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/main/images/signal_cable_layout.png?raw=true)" width=80%>
 </a>
