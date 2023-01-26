@@ -13,7 +13,7 @@ A short description of the parts used with some notes why they were chosen
 * Motor driver Pololu [DRV8834](https://www.pololu.com/product/2134) ($9)
 * [LM4040](https://www.adafruit.com/product/2200) ($8)- For a constant and known voltage supply for the voltage divider.
 * Analog-to-digital converter [ADS1115](https://www.adafruit.com/product/1085) ($15)
-* 3x Thermistors Amphenol [MC65F103AN](https://www.digikey.ch/de/products/detail/MC65F103AN/235-1451-ND/6165822?itemSeq=339770248) (3x $10)
+* 3x Thermistors Amphenol [MC65F103AN](https://www.digikey.ch/de/products/detail/MC65F103AN/235-1451-ND/6165822?itemSeq=339770248) (3x $10), if using other Thermistors, adapdt the code accordingly
 * 3x Reference Resistors 30 kOhm (high accuracy and low temperature dependance
 * 8x 10 kOhm Resistors
 * [Dual Motor Pololu Driver VNH5019](https://www.pololu.com/product/2507) ($100)
@@ -101,14 +101,21 @@ The small OLED display needs to be modified to work in SPI mode. For this, the t
 ### Power considerations
 The setup needs power for the Peltiers, the linear actuator and the controller box. The Peltiers can operate the fastet with a high voltage, however the Arduino and actuator can only handle limited Voltages. Therefore I split the power into two with
 
-* High Power for Peltiers
+* High Power Supply for Peltiers
     * VNH5019: max. 12 A, max. 24 V
     * Peltiers: max 6A, max. 23 V
-* Low Power for Linear actuator and Arduino
+* Low Power Supply for Linear actuator and Arduino
     * Arduino Mega: 7-12 V
     * DRV8834: 1.5 A / 2.5-10.8 V
 
 Never connect the USB cable and power the Arduino through the low power line (Power Button ON), as this can damage the Arduino Mega
+
+
+# Assembly Notes
+Make sure that the Peltier devices are connected with the right polarity, change the cable polarity when it cools instead of heats. Also ensure that the two peltier devices are in contact with the correct temperature sensor.
+
+If you use any other parts then specified above, make sure that no maximum Voltage / Ampere restricitons are violated. Check especially the power requirements / allowances for all power sockets, peltier devices and motors, as well as the allowance stated above if using these parts. Futhermore it is important to use the correct wire thickness when working with high Ampere currents. For a guide on this see [here](https://www.thespruce.com/matching-wire-size-to-circuit-amperage-1152865). 
+If any of these precautions are neglected it is likely that the device will set itself on fire!
 
 
 # Stage head
@@ -133,7 +140,7 @@ An important parameter is the overall weight of the stage, as it must be below t
 * **Cooling backplate**: This design depends on the microscope stage opening. The current design was made for a 160x110 mm opening "Universal insert" [I-3091](https://www.asiimaging.com/products/stages-inserts/160-x-110-mm-slide-inserts/). A copperplate can be added between Peltier device and cooling circuit to ensure tightness (even if the peltier device shoud crack).
 
 
-**Assembly Notes:**
+**Stage head Assembly Notes:**
 * Thermal paste should be applied with a Razor blade. It is very important that the thermal paste layer thickness is similar on both sides in order for the copper blocks to perfectly align. If they are not aligned properly the sample can not be moved across the blocks. 
 * It is recommended to use some alignment tool (e.g. 3D-printed T-piece) to make the copper blocks parallel towards the opening between them.
 * Screws need to be tightened very slowly and carfully to not break the Peltier device. 
