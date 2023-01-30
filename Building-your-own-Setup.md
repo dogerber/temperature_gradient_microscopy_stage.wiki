@@ -34,8 +34,6 @@ A short description of the parts used with some notes why they were chosen
 
 Approximate total cost of (non-custom) parts: $481
 
-**If you use any other parts** then specified above, make sure that no maximum Voltage / Ampere restricitons are violated. Check especially the power requirements / allowances for all power sockets, peltier devices and motors, as well as the allowance stated above if using these parts. Futhermore it is important to use the correct wire thickness when working with high Ampere currents. For a guide on this see [here](https://www.thespruce.com/matching-wire-size-to-circuit-amperage-1152865). 
-If any of these precautions are neglected it is likely that the device will set itself on fire!
 
 ## Wiring
 
@@ -121,7 +119,20 @@ Never connect the USB cable and power the Arduino through the low power line (Po
 
 
 # Assembly Notes
+
+**If you use any other parts** then specified above, make sure that no maximum Voltage / Ampere restricitons are violated. Check especially the power requirements / allowances for all power sockets, peltier devices and motors, as well as the allowance stated above if using these parts. Futhermore it is important to use the correct wire thickness when working with high Ampere currents. For a guide on this see [here](https://www.thespruce.com/matching-wire-size-to-circuit-amperage-1152865). 
+If any of these precautions are neglected it is likely that the device will set itself on fire!
+
+If you are using different Motors than specified here, make sure to adapt the code and wiring. For a general introduction of motors see [here](https://learn.adafruit.com/adafruit-motor-selection-guide).
+
+Make sure all thermistors are in good thermal contact with the material (i.e. with thermal paste) they are supposed to control and are secured in place. 
+If a thermistor losens itself, the feed-back loop will start to increase the power for the peltiers to the maximum level which can be dangerous for the equipment and the operator. The controller has no way of detecting if the thermistor is in the right place.
+Also make sure that the thermistor for the cooling circuit ("Cooling T" on screen, T_cooling_plate in code, A3) is actually in firm contact with the cooling circuit (e.g. the metal block that the coolant flows through). This is an important safety feature, as it will detect a thermal runway of the cooling. This can happen if the cooling is insufficient or broken, or if the peltiers start to overshoot (as written above). The controller box will disable peltier control (i.e. no power is supplied to the peltiers at all), if the cooling ciruit is to hot.
+It will also disable peltier control if any of thermistors are disconnected, broken, or measure temperatures outside the temperature range specified in the code (default: T_MIN = -45 °C, T_MAX = 40 °C).
+
 Make sure that the Peltier devices are connected with the right polarity, change the cable polarity when it cools instead of heats. Also ensure that the two peltier devices are in contact with the correct temperature sensor.
+
+Always test your setup when you modify it. Run extensive programs under realistic conditions and check for proper function and safety. Are there no water leaks? Does nothing heat up over time? 
 
 
 
