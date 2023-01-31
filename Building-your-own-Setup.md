@@ -123,7 +123,7 @@ Never connect the USB cable and power the Arduino through the low power line (Po
 **If you use any other parts** then specified above, make sure that no maximum Voltage / Ampere restricitons are violated. Check especially the power requirements / allowances for all power sockets, peltier devices and motors, as well as the allowance stated above if using these parts. Futhermore it is important to use the correct wire thickness when working with high Ampere currents. For a guide on this see [here](https://www.thespruce.com/matching-wire-size-to-circuit-amperage-1152865). 
 If any of these precautions are neglected it is likely that the device will set itself on fire!
 
-If you are using different Motors than specified here, make sure to adapt the code and wiring. For a general introduction of motors see [here](https://learn.adafruit.com/adafruit-motor-selection-guide).
+If you are using different Motors than specified here, make sure to adapt the code and wiring. A stepper motor is probably the type you need (sometimes already combined to be called a linear actuator). For a general introduction of stepper motors see [here](https://learn.adafruit.com/all-about-stepper-motors).
 
 Make sure all thermistors are in good thermal contact with the material (i.e. with thermal paste) they are supposed to control and are secured in place. 
 If a thermistor losens itself, the feed-back loop will start to increase the power for the peltiers to the maximum level which can be dangerous for the equipment and the operator. The controller has no way of detecting if the thermistor is in the right place.
