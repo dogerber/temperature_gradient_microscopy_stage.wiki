@@ -193,7 +193,7 @@ There are [many ways](https://en.wikipedia.org/wiki/PID_controller#Loop_tuning) 
 * Turn Dgain up to reduce any oscillation.
 
 To see the performance enable the Setting Settings/Output T to... and connect through USB (make sure to put the power switch in the off position). 
-Then open an (ARDUINO IDE)[https://www.arduino.cc/en/software] on the computer and open the Serial plotter (CTRL+L) to see the live performance of the setup.
+Then open an [ARDUINO IDE](https://www.arduino.cc/en/software) on the computer and open the Serial plotter (CTRL+L) to see the live performance of the setup.
 The variables can be changed on the running control box under Settings/PID. However they will reset to the values in the code, when the device is restarted. So once you know the correct values, also update the code values. 
 
 The performance is always a tradeoff between speed, precision and acceptable overshoot. It is worth noting, that the peltier heats much faster than it cools. I personally optimized for cooling performance and little overshoot. 
