@@ -117,6 +117,12 @@ The setup needs power for the Peltiers, the linear actuator and the controller b
 
 Never connect the USB cable and power the Arduino through the low power line (Power Button ON), as this can damage the Arduino Mega.
 
+<details>
+  <summary>Power wire connections</summary>
+<a href="https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/main/images/power%20wire%20schematic.png?raw=true">
+<img src="https://github.com/dogerber/temperature_gradient_microscopy_stage/blob/main/images/power%20wire%20schematic.png?raw=true" width=80%>
+</a>
+</details>
 
 # Assembly Notes
 
