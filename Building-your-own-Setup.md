@@ -192,8 +192,18 @@ There are [many ways](https://en.wikipedia.org/wiki/PID_controller#Loop_tuning) 
 * Turn Igain up until the signal reaches the target within reasonable time
 * Turn Dgain up to reduce any oscillation.
 
+To see the performance enable the Setting Settings/Output T to... and connect through USB (make sure to put the power switch in the off position). 
+Then open an (ARDUINO IDE)[https://www.arduino.cc/en/software] on the computer and open the Serial plotter (CTRL+L) to see the live performance of the setup.
+The variables can be changed on the running control box under Settings/PID. However they will reset to the values in the code, when the device is restarted. So once you know the correct values, also update the code values. 
+
 The performance is always a tradeoff between speed, precision and acceptable overshoot. It is worth noting, that the peltier heats much faster than it cools. I personally optimized for cooling performance and little overshoot. 
 
 
 ## Motor movement calibration
-The motor stepsize should be measured on a microscope and updated in the code for the Arduino. The variable "mot_maxPos" must then be adjusted to prevent movement out of the range of the linear actuator.
+The motor stepsize should be measured on a microscope and updated in the code for the Arduino. 
+For this:
+- Put stage head on microscope and focus on something that will be moved by the motor.
+- Set stepsize to 1 at Settings/motorstepsize [um], so that the motor moves in whole motor(micro)steps
+- Move by a (large) amount of motor steps, measure the translation this causes on the microscope. 
+- calculate the stepsize from this and update the code.
+- The variable "mot_maxPos" must also be adjusted to prevent movement out of the range of the linear actuator.
