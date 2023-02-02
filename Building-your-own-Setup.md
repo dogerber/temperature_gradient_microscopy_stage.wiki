@@ -176,6 +176,7 @@ An important parameter is the overall weight of the stage, as it must be below t
 # Calibration
 
 ## Temperature measurement calibration
+Make sure to measure the resistors you build into the controller box as precisely as possible and update the values R_Ref* in the code.
 Temperatue is determined by measuring the resistance of the thermistors and converting this into a temperature. In order to check the measurement the resistance of resistors should be checked. Measurement noise can be reduced by either adding appropriate capacitors, averaging measurements and shielding the wires.
 If the correct resistance is measured, the temperature measured should also be checked. Best practise is to use an [ice bath](https://www.thermoworks.com/thermapen101-creating-an-icebath/) or a calibrated reference thermometer. 
 
