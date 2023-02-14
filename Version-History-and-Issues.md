@@ -4,6 +4,8 @@
 
 # Planned features
 * Temperature cycling mode
+* Screensaver to minimize Pixel burn of the OLED screen (turn screen off after some time, re-activate at button press)
+* save all variables to text file on SD card, not just motorposition
 
 # Issues
 ## Code
